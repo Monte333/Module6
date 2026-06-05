@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="BusinessProcess.СогласованиеОтпуска" id="0042cc7c-0bed-40ac-b1ca-9dd48cb978a6" configVersion="8d5679975f7efc44aa4dad85711512fe00000000">
+			<Metadata name="BusinessProcess.СогласованиеОтпуска.Attribute.Сотрудник" id="1a2a97cd-7a00-4a3d-8db4-77ee00118c1b"/>
+			<Metadata name="BusinessProcess.СогласованиеОтпуска.Attribute.Состояние" id="333134d7-a04b-4143-b37f-7e469f66d2ba"/>
+			<Metadata name="BusinessProcess.СогласованиеОтпуска.Attribute.ДатаОкончания" id="73658ecc-c724-4641-81d1-30b508f12505"/>
+			<Metadata name="BusinessProcess.СогласованиеОтпуска.Attribute.ДатаНачала" id="b2b4b0bc-3197-469c-a47a-2772c35b3e49"/>
+		</Metadata>
+		<Metadata name="BusinessProcess.СогласованиеОтпуска.Flowchart" id="0042cc7c-0bed-40ac-b1ca-9dd48cb978a6.7" configVersion="b5c77a8738796b4396e481304f1a6b8f00000000"/>
+		<Metadata name="BusinessProcess.СогласованиеОтпуска.ObjectModule" id="0042cc7c-0bed-40ac-b1ca-9dd48cb978a6.6" configVersion="0b9d4895f068ed4faec97621d828396f00000000"/>
+		<Metadata name="Catalog.Пользователи" id="36d2e0d1-f4f8-4349-ac5d-6439e9b90342" configVersion="a54b00330b86584f95f2fc0495bc515500000000"/>
+		<Metadata name="Catalog.РолиИсполнителей" id="62c9e9f2-17a3-416b-abc2-6d13154d59ad" configVersion="74118a3866067b4f998eef208c506bfd00000000"/>
+		<Metadata name="Catalog.Сотрудники" id="ecb22af2-db37-4d62-81ac-f8b800488e3e" configVersion="1946f92939eeb1499814541a8b8b549a00000000"/>
+		<Metadata name="Configuration.Конфигурация" id="1c8cee8a-1db2-4560-ace2-58570e039688" configVersion="fe2ed5b37644c142af47033a3c22db0400000000"/>
+		<Metadata name="Configuration.Конфигурация.MainSectionCommandInterface" id="719de411-5b8d-45d6-890e-964c842b17dc.9" configVersion="61a06028d9af51488b6798fad0cb99e400000000"/>
+		<Metadata name="InformationRegister.АдресацияИсполнителей" id="3c563a80-663b-4119-b6c5-0b8591952d2e" configVersion="18d22498e89f8b48a0b9d3157d56c84b00000000">
+			<Metadata name="InformationRegister.АдресацияИсполнителей.Dimension.Пользователь" id="90884a6b-6bf7-430b-b302-519c5cb26bee"/>
+			<Metadata name="InformationRegister.АдресацияИсполнителей.Dimension.Роль" id="9094c16d-c8d8-49bc-96a2-12f6fa08c272"/>
+		</Metadata>
+		<Metadata name="Language.Русский" id="2d0fae6e-adfb-473d-bf35-efb1bd6f2ada" configVersion="ce3f3818fd741648b4e1007fa23913b100000000"/>
+		<Metadata name="Task.ЗадачаИсполнителю" id="04bc48fc-11ee-4e4c-b0b5-adf9272c3933" configVersion="05f9473632e09a4abf22046f4f4169ba00000000">
+			<Metadata name="Task.ЗадачаИсполнителю.AddressingAttribute.Пользователь" id="1ffc9c87-389b-4ec3-bed7-548dba2f0828"/>
+			<Metadata name="Task.ЗадачаИсполнителю.AddressingAttribute.Роль" id="3c1b9af6-57b7-4d55-a20a-642e72592000"/>
+			<Metadata name="Task.ЗадачаИсполнителю.Attribute.СрокИсполнения" id="53c43a14-a166-4382-9ad0-55d20c7e7f75"/>
+			<Metadata name="Task.ЗадачаИсполнителю.Attribute.РезультатВыполнения" id="74f8a830-16fb-4b89-ab45-8810168f66cd"/>
+		</Metadata>
+		<Metadata name="Task.ЗадачаИсполнителю.Form.ФормаЗадачи" id="c27ae7af-face-4984-826e-2aa7de6ea8e5" configVersion="6cc6219e1bb9594e84ab8959c930b31400000000"/>
+		<Metadata name="Task.ЗадачаИсполнителю.Form.ФормаЗадачи.Form" id="c27ae7af-face-4984-826e-2aa7de6ea8e5.0" configVersion="ed716a3e4d4c3442a8a195fb3b301ff800000000"/>
+		<Metadata name="Task.ЗадачаИсполнителю.Form.ФормаСписка" id="09cc6d40-4235-4142-906b-0ae23694d2a0" configVersion="4b26b6b7e76c5946a09f0a5e0a87424500000000"/>
+		<Metadata name="Task.ЗадачаИсполнителю.Form.ФормаСписка.Form" id="09cc6d40-4235-4142-906b-0ae23694d2a0.0" configVersion="826812dfe718174da37fd079b960398700000000"/>
+	</ConfigVersions>
+</ConfigDumpInfo>
